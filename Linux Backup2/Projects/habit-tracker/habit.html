@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Habit Tracker </title>
+</head>
+<body>
+<h1>My Habit Tracker </h1>
+<label><input type = "checkbox" onchange="save()"> Study Course </label><br>
+<label><input type = "checkbox" onchange="save()"> Build one project </label><br>
+<label><input type = "checkbox" onchange="save()"> Study DevOps </label><br>
+<label><input type = "checkbox" onchange="save()"> Workout </label><br>
+<label><input type = "checkbox" onchange="save()"> Book </label><br>
+<label><input type = "checkbox" onchange="save()"> No Distractions </label><br>
+<label><input type = "checkbox" onchange="save()"> Practice Code </label><br>
+</body>
+</html>
+<script>
+const checkboxes = document.querySelectorAll("input");
+function save(){checkboxes.forEach((box,i)=>{localStorage,setItem("habit" + i, box.checked);
+});
+}
+function load(){checkboxes.forEach((box,i)=>{box.checked =localStorage.getItem("habit" + i) === "true";
+});
+}
+load();
+</script>
+</body>
+</html>
+

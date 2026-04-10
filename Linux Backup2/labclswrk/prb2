@@ -1,0 +1,10 @@
+Read one input from the user
+find the remainder
+if else can be used
+
+if [ cond ]
+then 
+mul of 5
+else
+not a mul of 5
+fi

@@ -1,0 +1,6 @@
+for i in black red green
+do
+echo $i
+done
+
+#for loop works according to num of iteration in first one it print black, in second one red and in third time green

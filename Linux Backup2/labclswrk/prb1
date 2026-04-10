@@ -1,0 +1,10 @@
+read the 2 inputs from the user
+find the product of two numbers
+find the remainder (modules - 6%2 = 0 )
+
+if [ cond ]
+then 
+even 
+else 
+odd
+fi

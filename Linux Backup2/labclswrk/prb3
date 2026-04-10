@@ -1,0 +1,7 @@
+read two inputs from the user 
+
+if [ cond ]
+then 
+first is mul of sec
+else
+first is not a mul of sec

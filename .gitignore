@@ -1,0 +1,13 @@
+.minikube/
+.cache/
+*.iso
+*.tar
+.minikube/
+.cache/
+*.iso
+*.tar
+.minikube/
+.cache/
+*.iso
+*.zip
+*.tar

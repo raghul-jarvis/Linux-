@@ -1,0 +1,10 @@
+/home/raghul
+
+hello
+whar up
+hell yah
+breakung bad
+game of thrones
+stranger things
+
+ls: cannot access 'abc': No such file or directory

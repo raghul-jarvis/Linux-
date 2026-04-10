@@ -1,0 +1,8 @@
+[user]
+	com = Raghul
+	email = raghulbharathi.dev@gmail.com
+	name = raghul-jarvis
+[http]
+	postBuffer = 1048576000
+[credential]
+	helper = store
